@@ -1,7 +1,7 @@
 ---
 title: "What does a whole-home water filtration system do? How it works and how it's set up"
 description: A plain-language guide to whole-home water filtration. What it removes and what it doesn't, the parts inside, how a system is configured with a softener, and how it's sized and maintained in a Kansas City home.
-date: 2026-12-10
+date: 2026-12-05
 ---
 A whole-home water filtration system is a filter on your main water line, installed where water enters the house. Every drop you use passes through it first, so the water at every faucet, shower, tub, washing machine, and fridge is filtered, not just one tap in the kitchen.
 

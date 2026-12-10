@@ -1,7 +1,7 @@
 ---
 title: "Overland Park water quality report, explained: what's in WaterOne tap water"
 description: We read WaterOne's latest water quality report for Overland Park and the rest of Johnson County. Here's how hard the water is, what was detected, how it compares to federal limits, and which home systems handle what.
-date: 2026-12-10
+date: 2026-11-29
 ---
 If you live in Overland Park, your tap water comes from **WaterOne**, the independent public utility that serves Overland Park and 16 other Johnson County cities. Every year WaterOne publishes a water quality report, also called a Consumer Confidence Report. It's full of tables and abbreviations, so we read it for you. Here's what the 2026 report (covering 2025 test data) says, in plain English.
 
