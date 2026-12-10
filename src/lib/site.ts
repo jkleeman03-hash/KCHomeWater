@@ -2,7 +2,7 @@
 export const site = {
   name: "KC Home Water",
   legalName: "Whole Home Water LLC",
-  url: "https://kchomewater.com",
+  url: "https://www.kchomewater.com",
   phoneDisplay: "(816) 705-0137",
   phoneHref: "tel:+18167050137",
   email: "contact@kchomewater.com",
